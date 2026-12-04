@@ -13,8 +13,8 @@ Note: If `API_PORT` or `APP_PORT` are not set, the system will attempt to parse 
 ## Installation
 
 ```bash
-# Install backend dependencies
-cd api && uv sync
+# Install backend dependencies from the repository root
+uv sync --locked
 
 # Install frontend dependencies
 cd app && pnpm install
@@ -91,7 +91,7 @@ Run `pnpm --dir app run lint` from the repository root. The [ESLint configuratio
 ### Development Workflow
 1. Start backend server:
    ```bash
-   uv run api/main.py
+   uv run --locked python api/main.py
    ```
 
 2. Start frontend development server:
@@ -116,10 +116,11 @@ Run `pnpm --dir app run lint` from the repository root. The [ESLint configuratio
    cd app && pnpm test
    ```
 
-2. Run backend tests:
+2. Check backend types from the repository root:
    ```bash
-   uv run -m pytest
+   uv run --locked pyright --project . api
    ```
+   The tracked Python import test requires `types_def`, which is missing from the repository. The type check does not replace that test.
 
 ### Building for Production
 1. Build frontend:
@@ -127,8 +128,7 @@ Run `pnpm --dir app run lint` from the repository root. The [ESLint configuratio
    cd app && pnpm build
    ```
 
-2. Deploy backend:
+2. Install the backend’s locked dependencies from the repository root:
    ```bash
-   uv pip install -r requirements.txt
-   python api/main.py
+   uv sync --locked --no-dev
    ```

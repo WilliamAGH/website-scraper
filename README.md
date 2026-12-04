@@ -11,8 +11,8 @@ cp .env.example .env
 
 2. Install dependencies:
 ```bash
-# Backend (using uv package manager)
-cd api && uv sync
+# Backend (from the repository root)
+uv sync --locked
 
 # Frontend (using pnpm)
 cd app && pnpm install
@@ -21,7 +21,7 @@ cd app && pnpm install
 3. Start the servers:
 ```bash
 # Terminal 1: Start backend (default: http://localhost:5015)
-uv run api/main.py
+uv run --locked python api/main.py
 
 # Terminal 2: Start frontend (default: http://localhost:3015)
 cd app && pnpm run dev

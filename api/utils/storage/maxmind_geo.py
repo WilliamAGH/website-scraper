@@ -15,7 +15,7 @@ from OpenSSL import crypto
 from urllib.parse import urlparse
 from pathlib import Path
 from typing import Dict, List, Optional, Union, Any, cast, Type, TypeVar, ClassVar
-from utils.storage.s3_bucket import s3_manager
+from api.utils.storage.s3_bucket import s3_manager
 from types_def.utils.storage.maxmind_geo import GeoIPManager as GeoIPManagerProtocol
 
 logger = logging.getLogger(__name__)

@@ -10,7 +10,7 @@ import logging
 import json
 from bs4 import BeautifulSoup, Tag
 from urllib.parse import urljoin
-from utils.helpers.url_parsing import normalize_url
+from api.utils.helpers.url_parsing import normalize_url
 import re
 import difflib
 from typing import Dict, List, Tuple, Optional, Any, Union, cast

@@ -12,8 +12,8 @@ import json
 import re
 from typing import Dict, List, Optional, Union, Any, cast
 import geoip2.database
-from utils.storage.maxmind_geo import geoip_manager
-from utils.helpers.url_parsing import normalize_url
+from api.utils.storage.maxmind_geo import geoip_manager
+from api.utils.helpers.url_parsing import normalize_url
 from urllib.parse import urlparse
 from types_def.data import GeoLocation, LocationSignals, AddressInfo, LanguageRegion
 

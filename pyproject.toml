@@ -23,6 +23,7 @@ dependencies = [
     "python-dotenv>=1.0.0",
     "requests>=2.32.3",
     "sentry-sdk>=2.21.0",
+    "strawberry-graphql[flask]>=0.345.0,<0.346",
     "toml>=0.10.2",
     "trafilatura>=2.0.0",
     "uuid7>=0.1.0",
@@ -32,54 +33,22 @@ dependencies = [
 requires = ["setuptools>=42.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
-[project.scripts]
-add-dep = "scripts.add_dep:main"
-
-[tool.setuptools.package-data]
-types_def = ["py.typed"]
-utils = ["py.typed"]
-
 [tool.setuptools.packages]
-find = {where = ["."], exclude = ["static", "templates", "attached_assets"]}
+find = {include = ["api", "api.*"], exclude = ["api.tests", "api.tests.*", "api.build", "api.build.*", "api.dist", "api.dist.*"]}
 
 [tool.pyright]
-include = ["."]
-exclude = [
-    "**/node_modules",
-    "**/__pycache__",
-    "**/.venv/**",
-    "**/site-packages/**",
-    "/Library/Frameworks/Python.framework/**",
-    "~/Library/**",
-    "/Library/**",
-    "/bin/**",
-    "build",
-    "dist"
-]
-ignore = [
-    ".venv",
-    "site-packages",
-    "/Library/Frameworks/Python.framework",
-    "/bin"
-]
-stubPath = "types_def/stubs"
-reportMissingImports = true
-reportMissingTypeStubs = false
+include = ["api"]
+exclude = ["api/build", "api/dist"]
 pythonVersion = "3.12"
-pythonPlatform = "Darwin"
 typeCheckingMode = "basic"
-useLibraryCodeForTypes = true
-
-[tool.pylance]
+defineConstant = {DEBUG = true}
+reportMissingImports = true
 reportMissingModuleSource = "warning"
+reportMissingTypeStubs = false
+useLibraryCodeForTypes = true
 
 [tool.mypy]
 python_version = "3.12"
 warn_return_any = true
 warn_unused_configs = true
-mypy_path = "types_def/stubs"
-
-[[tool.pyright.executionEnvironments]]
-root = "."
-extraPaths = ["/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages"]
 
