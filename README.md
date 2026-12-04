@@ -110,11 +110,10 @@ Frontend (default: http://localhost:3015):
 
 ## Documentation
 
-- [API Documentation](docs/api.md) - Backend API endpoints and usage
-- [Frontend Guide](docs/frontend.md) - Frontend architecture and components
-- [Integration Guide](docs/integration.md) - Frontend-Backend integration guide
-- [Development Guide](docs/dev_guide.md) - Development workflow and best practices
-- [Repository Rules](docs/repo_rules.md) - Code organization and type safety
+- [API Documentation](docs/dev/api.md) covers backend endpoints and usage.
+- [Frontend Guide](docs/dev/app.md) describes frontend architecture and components.
+- [Development Guide](docs/dev/dev_guide.md) covers local setup and checks.
+- [Repository Rules](docs/dev/repo_rules.md) describe code organization.
 
 ## Project Structure
 

@@ -79,21 +79,7 @@ The project uses a dual TypeScript configuration:
 ```
 
 ### ESLint Setup
-ESLint is configured for strict TypeScript checking:
-
-```json
-{
-  "root": true,
-  "parser": "@typescript-eslint/parser",
-  "parserOptions": {
-    "project": [
-      "./tsconfig.json",
-      "./tsconfig.node.json"
-    ],
-    "tsconfigRootDir": "./app"
-  }
-}
-```
+Run `pnpm --dir app run lint` from the repository root. The [ESLint configuration](../../app/.eslintrc.cjs) resolves both TypeScript projects relative to its own directory.
 
 ### Environment Variables
 1. Copy `.env.example` to `.env`
