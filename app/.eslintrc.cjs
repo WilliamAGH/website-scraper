@@ -1,4 +1,4 @@
-{
+module.exports = {
   "root": true,
   "env": {
     "browser": true,
@@ -18,7 +18,7 @@
       "./tsconfig.json",
       "./tsconfig.node.json"
     ],
-    "tsconfigRootDir": "./app"
+    "tsconfigRootDir": __dirname
   },
   "plugins": ["@typescript-eslint", "react"],
   "rules": {

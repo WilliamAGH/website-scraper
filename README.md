@@ -55,7 +55,7 @@ cd app && pnpm run dev
 - `app/vite.config.ts`: Vite configuration with env and proxy setup
 - `app/tsconfig.json`: TypeScript configuration for app
 - `app/tsconfig.node.json`: TypeScript configuration for Vite
-- `app/.eslintrc.json`: ESLint configuration with TypeScript support
+- `app/.eslintrc.cjs`: ESLint configuration with TypeScript support
 
 ## Environment Variables
 
@@ -84,7 +84,7 @@ The project uses a strict TypeScript-enabled ESLint configuration:
 Key files:
 ```
 app/
-├── .eslintrc.json     # ESLint config
+├── .eslintrc.cjs     # ESLint config
 ├── tsconfig.json      # Main TS config
 └── tsconfig.node.json # Vite/Node TS config
 ```
