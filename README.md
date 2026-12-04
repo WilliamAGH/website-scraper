@@ -1,7 +1,5 @@
 # Website Scraper v0.0.1 - Experimental
 
-You can experiment with the deployed version of this app at [https://webentityscraper.iocloudhost.net/](https://webentityscraper.iocloudhost.net/).
-
 A modern, full-stack web application with type safe JavaScript frontend and Python backend.
 
 ## Quick Start
