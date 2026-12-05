@@ -19,6 +19,7 @@ dependencies = [
     "openai>=1.62.0",
     "psycopg2-binary>=2.9.10",
     "pyOpenSSL>=25.0.0",
+    "pydantic-settings>=2.15.0",
     "pyright>=1.1.394",
     "python-dotenv>=1.0.0",
     "requests>=2.32.3",
