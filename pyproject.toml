@@ -23,7 +23,6 @@ dependencies = [
     "pyright>=1.1.394",
     "python-dotenv>=1.0.0",
     "requests>=2.32.3",
-    "sentry-sdk>=2.21.0",
     "strawberry-graphql[flask]>=0.345.0,<0.346",
     "toml>=0.10.2",
     "trafilatura>=2.0.0",
