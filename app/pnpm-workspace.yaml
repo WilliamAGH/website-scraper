@@ -1,0 +1,6 @@
+virtualStoreType: global
+
+# The app builds and runs without these packages' install scripts.
+allowBuilds:
+  "@swc/core": false
+  esbuild: false
