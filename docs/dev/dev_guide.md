@@ -114,7 +114,6 @@ Run `pnpm --dir app run lint` from the repository root. The [ESLint configuratio
    ```bash
    uv run --locked pyright --project . api
    ```
-   The tracked Python import test requires `types_def`, which is missing from the repository. The type check does not replace that test.
 
 ### Building for Production
 1. Build frontend:
