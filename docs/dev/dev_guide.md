@@ -2,13 +2,7 @@
 
 ## Environment Setup
 
-Configure environment variables in `.env`:
-   - `API_URL`: Backend API URL (default: http://localhost:5000)
-   - `APP_URL`: Frontend URL (default: http://localhost:3000)
-   - `API_PORT`: Optional override for backend port
-   - `APP_PORT`: Optional override for frontend port
-
-Note: If `API_PORT` or `APP_PORT` are not set, the system will attempt to parse the port from `API_URL` or `APP_URL` respectively.
+Copy `.env.example` to `.env` at the repository root. The example uses `http://localhost:5005` for `API_URL` and `http://localhost:3005` for `APP_URL`. The backend uses `API_PORT` when set and otherwise reads the port from `API_URL`. Vite reads the frontend port from `APP_URL`.
 
 ## Installation
 
@@ -17,7 +11,7 @@ Note: If `API_PORT` or `APP_PORT` are not set, the system will attempt to parse 
 uv sync --locked
 
 # Install frontend dependencies
-cd app && pnpm install
+pnpm --dir app install
 ```
 
 ### Prerequisites
@@ -89,19 +83,19 @@ Run `pnpm --dir app run lint` from the repository root. The [ESLint configuratio
    - Optional: `DATABASE_URL` for custom database
 
 ### Development Workflow
-1. Start backend server:
+1. Start the backend from the repository root:
    ```bash
    uv run --locked python api/main.py
    ```
 
 2. Start frontend development server:
    ```bash
-   cd app && pnpm run dev
+   pnpm --dir app run dev
    ```
 
-3. Access the application:
-   - Frontend: http://localhost:3015
-   - Backend API: http://localhost:5015
+3. With the example configuration, open:
+   - Frontend: http://localhost:3005
+   - Backend API: http://localhost:5005
 
 ### Code Organization
 - Use absolute imports with `@/` prefix

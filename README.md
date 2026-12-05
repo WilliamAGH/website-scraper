@@ -4,7 +4,9 @@ A modern, full-stack web application with type safe JavaScript frontend and Pyth
 
 ## Quick Start
 
-1. Setup local environment variables:
+Run these commands from the repository root.
+
+1. Set up local environment variables:
 ```bash
 cp .env.example .env
 ```
@@ -15,16 +17,16 @@ cp .env.example .env
 uv sync --locked
 
 # Frontend (using pnpm)
-cd app && pnpm install
+pnpm --dir app install
 ```
 
 3. Start the servers:
 ```bash
-# Terminal 1: Start backend (default: http://localhost:5015)
+# Terminal 1: Start the backend (http://localhost:5005 with the example configuration)
 uv run --locked python api/main.py
 
-# Terminal 2: Start frontend (default: http://localhost:3015)
-cd app && pnpm run dev
+# Terminal 2: Start the frontend (http://localhost:3005 with the example configuration)
+pnpm --dir app run dev
 ```
 
 ## Tech Stack
@@ -61,10 +63,9 @@ cd app && pnpm run dev
 
 ```bash
 # Application URLs and Ports
-API_URL=http://localhost:5015    # Backend URL
-APP_URL=http://localhost:3015    # Frontend URL
-# API_PORT=5015                  # Optional: Override API port
-# APP_PORT=3015                  # Optional: Override APP port
+API_URL=http://localhost:5005    # Backend URL
+APP_URL=http://localhost:3005    # Frontend URL and port
+# API_PORT=5005                  # Optional: Override API port
 
 # Security
 SESSION_SECRET=your_secret_here  # Session encryption key
@@ -97,13 +98,13 @@ app/
 
 ## Available Endpoints
 
-Backend (default: http://localhost:5015):
+Backend (http://localhost:5005 with the example configuration):
 - `/api/health` - Health check endpoint
 - `/api/v1/*` - REST API endpoints
 - `/trpc/*` - tRPC endpoints
 - `/graphql` - GraphQL endpoint
 
-Frontend (default: http://localhost:3015):
+Frontend (http://localhost:3005 with the example configuration):
 - Main application interface
 - Dark/light mode toggle
 - Responsive design
